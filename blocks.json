@@ -24,9 +24,9 @@
       "up": "sapling_pale_oak_top",
       "east": "sapling_pale_oak",
       "north": "sapling_pale_oak_side",
-      "down": "sapling_pale_oak_top",
+      "down": "sapling_pale_oak_top_pot",
       "west": "sapling_pale_oak_pot",
-      "south": "sapling_pale_oak_side"
+      "south": "sapling_pale_oak_side_pot"
     }
   },
   "oak_sapling": {
@@ -40,17 +40,17 @@
       "south": "sapling_oak_side_pot"
     }
   },
-  "spruce_sapling": {
-    "blockshape" : "azalea",
-    "textures": {
-      "up": "sapling_spruce_top",
-      "east": "sapling_spruce",
-      "north": "sapling_spruce_side",
-      "down": "sapling_spruce_top_pot",
-      "west": "sapling_spruce_pot",
-      "south": "sapling_spruce_side_pot"
-    }
-  },
+//  "spruce_sapling": {
+//    "blockshape" : "azalea",
+//    "textures": {
+//      "up": "sapling_spruce_top",
+//      "east": "sapling_spruce",
+//      "north": "sapling_spruce_side",
+//      "down": "sapling_spruce_top_pot",
+//      "west": "sapling_spruce_pot",
+//      "south": "sapling_spruce_side_pot"
+//    }
+//  },
   "birch_sapling": {
     "blockshape" : "azalea",
     "textures": {
@@ -62,17 +62,17 @@
       "south": "sapling_birch_side_pot"
     }
   },
-  "jungle_sapling": {
-    "blockshape" : "azalea",
-    "textures": {
-      "up": "sapling_jungle_top",
-      "east": "sapling_jungle",
-      "north": "sapling_jungle_side",
-      "down": "sapling_jungle_top_pot",
-      "west": "sapling_jungle_pot",
-      "south": "sapling_jungle_side_pot"
-    }
-  },
+//  "jungle_sapling": {
+//    "blockshape" : "azalea",
+//    "textures": {
+//      "up": "sapling_jungle_top",
+//      "east": "sapling_jungle",
+//      "north": "sapling_jungle_side",
+//      "down": "sapling_jungle_top_pot",
+//      "west": "sapling_jungle_pot",
+//      "south": "sapling_jungle_side_pot"
+//    }
+//  },
   "acacia_sapling": {
     "blockshape" : "azalea",
     "textures": {
@@ -101,9 +101,20 @@
       "up": "sapling_cherry_top",
       "east": "sapling_cherry",
       "north": "sapling_cherry_side",
-      "down": "sapling_cherry_top",
+      "down": "sapling_cherry_top_pot",
       "west": "sapling_cherry_pot",
-      "south": "sapling_cherry_side"
+      "south": "sapling_cherry_side_pot"
+		}
+	},
+  "poplar_sapling": {
+    "blockshape" : "azalea",
+    "textures": {
+      "up": "sapling_poplar_top",
+      "east": "sapling_poplar",
+      "north": "sapling_poplar_side",
+      "down": "sapling_poplar_top_pot",
+      "west": "sapling_poplar_pot",
+      "south": "sapling_poplar_side_pot"
 		}
 	},
 	"sweet_berry_bush" : {
@@ -213,12 +224,12 @@
       "carried_textures" : "bell_carried",
       "sound" : "metal",
       "textures" : {
-         "down" : "bell_bottom",
+         "west" : "bell_stone",
          "east" : "bell_stick",
-         "north" : "bell_side",
-         "south" : "bell_side",
+         "down" : "bell_bottom",
          "up" : "bell_top",
-         "west" : "bell_rock"
+         "north" : "bell_side",
+         "south" : "bell_side"
       }
    },
    "lodestone": {

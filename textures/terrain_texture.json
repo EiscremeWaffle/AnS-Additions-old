@@ -13,6 +13,7 @@
     "reeds": {
       "textures": ["textures/blocks/extra/foliage/reeds/reeds"]
     },
+	//// pale_oak
     "sapling_pale_oak": {
       "textures": "textures/blocks/extra/foliage/pale/sapling_pale_oak"
     },
@@ -22,6 +23,16 @@
     "sapling_pale_oak_side": {
       "textures": "textures/blocks/extra/foliage/pale/sapling_pale_oak_side"
     },
+    "sapling_pale_oak_pot": {
+      "textures": "textures/blocks/extra/foliage/pale/sapling_pale_oak_pot"
+    },
+    "sapling_pale_oak_top_pot": {
+      "textures": "textures/blocks/extra/foliage/pale/sapling_pale_oak_top_pot"
+    },
+    "sapling_pale_oak_side_pot": {
+      "textures": "textures/blocks/extra/foliage/pale/sapling_pale_oak_side_pot"
+    },
+	//// oak
     "sapling_oak": {
       "textures": "textures/blocks/extra/foliage/oak/sapling_oak"
     },
@@ -35,11 +46,12 @@
       "textures": "textures/blocks/extra/foliage/oak/sapling_oak_pot"
     },
     "sapling_oak_side_pot": {
-      "textures": "textures/blocks/extra/foliage/oak/sapling_oak_side"
+      "textures": "textures/blocks/extra/foliage/oak/sapling_oak_side_pot"
     },
     "sapling_oak_top_pot": {
-      "textures": "textures/blocks/extra/foliage/oak/sapling_oak_top"
+      "textures": "textures/blocks/extra/foliage/oak/sapling_oak_top_pot"
     },
+	//// spruce
     "sapling_spruce": {
       "textures": "textures/blocks/extra/foliage/spruce/sapling_spruce"
     },
@@ -58,6 +70,7 @@
     "sapling_spruce_pot": {
       "textures": "textures/blocks/extra/foliage/spruce/sapling_spruce_pot"
     },
+	//// birch
     "sapling_birch": {
       "textures": "textures/blocks/extra/foliage/birch/sapling_birch"
     },
@@ -76,6 +89,7 @@
     "sapling_birch_pot": {
       "textures": "textures/blocks/extra/foliage/birch/sapling_birch_pot"
     },
+	//// jungle
     "sapling_jungle": {
       "textures": "textures/blocks/extra/foliage/jungle/sapling_jungle"
     },
@@ -94,6 +108,7 @@
     "sapling_jungle_pot": {
       "textures": "textures/blocks/extra/foliage/jungle/sapling_jungle_pot"
     },
+	//// acacia
     "sapling_acacia": {
       "textures": "textures/blocks/extra/foliage/acacia/sapling_acacia"
     },
@@ -104,14 +119,15 @@
       "textures": "textures/blocks/extra/foliage/acacia/sapling_acacia_side"
     },
     "sapling_acacia_top_pot": {
-      "textures": "textures/blocks/extra/foliage/acacia/sapling_acacia_top"
+      "textures": "textures/blocks/extra/foliage/acacia/sapling_acacia_top_pot"
     },
     "sapling_acacia_side_pot": {
-      "textures": "textures/blocks/extra/foliage/acacia/sapling_acacia_side"
+      "textures": "textures/blocks/extra/foliage/acacia/sapling_acacia_side_pot"
     },
     "sapling_acacia_pot": {
       "textures": "textures/blocks/extra/foliage/acacia/sapling_acacia_pot"
     },
+	//// dark_oak
     "sapling_dark_oak": {
       "textures": "textures/blocks/extra/foliage/dark/sapling_roofed_oak"
     },
@@ -122,7 +138,7 @@
       "textures": "textures/blocks/extra/foliage/dark/sapling_roofed_oak_side"
     },
     "sapling_dark_oak_top_pot": {
-      "textures": "textures/blocks/extra/foliage/dark/sapling_roofed_oak_top"
+      "textures": "textures/blocks/extra/foliage/dark/sapling_roofed_oak_top_pot"
     },
     "sapling_dark_oak_side_pot": {
       "textures": "textures/blocks/extra/foliage/dark/sapling_roofed_oak_side_pot"
@@ -130,36 +146,7 @@
     "sapling_dark_oak_pot": {
       "textures": "textures/blocks/extra/foliage/dark/sapling_roofed_oak_pot"
     },
-    "sapling_top": {
-      "textures": [
-        "textures/blocks/extra/foliage/oak/sapling_oak_top",
-        "textures/blocks/extra/foliage/spruce/sapling_spruce_top",
-        "textures/blocks/extra/foliage/birch/sapling_birch_top",
-        "textures/blocks/extra/foliage/jungle/sapling_jungle_top",
-        "textures/blocks/extra/foliage/acacia/sapling_acacia_top",
-        "textures/blocks/extra/foliage/dark/sapling_roofed_oak_top"
-      ]
-    },
-    "sapling_side": {
-      "textures": [
-        "textures/blocks/extra/foliage/oak/sapling_oak_side",
-        "textures/blocks/extra/foliage/spruce/sapling_spruce_side",
-        "textures/blocks/extra/foliage/birch/sapling_birch_side",
-        "textures/blocks/extra/foliage/jungle/sapling_jungle_side",
-        "textures/blocks/extra/foliage/acacia/sapling_acacia_side",
-        "textures/blocks/extra/foliage/dark/sapling_roofed_oak_side"
-      ]
-    },
-    "sapling": {
-      "textures": [
-        "textures/blocks/extra/foliage/oak/sapling_oak",
-        "textures/blocks/extra/foliage/spruce/sapling_spruce",
-        "textures/blocks/extra/foliage/birch/sapling_birch",
-        "textures/blocks/extra/foliage/jungle/sapling_jungle",
-        "textures/blocks/extra/foliage/acacia/sapling_acacia",
-        "textures/blocks/extra/foliage/dark/sapling_roofed_oak"
-      ]
-    },
+	//// cherry
     "sapling_cherry": {
       "textures": "textures/blocks/extra/foliage/cherry/sapling_cherry"
     },
@@ -169,35 +156,101 @@
     "sapling_cherry_side": {
       "textures": "textures/blocks/extra/foliage/cherry/sapling_cherry_side"
     },
-    "sapling_top_pot": {
+    "sapling_cherry_pot": {
+      "textures": "textures/blocks/extra/foliage/cherry/sapling_cherry_pot"
+    },
+    "sapling_cherry_top_pot": {
+      "textures": "textures/blocks/extra/foliage/cherry/sapling_cherry_top_pot"
+    },
+    "sapling_cherry_side_pot": {
+      "textures": "textures/blocks/extra/foliage/cherry/sapling_cherry_side_pot"
+    },
+	//// poplar
+	"sapling_poplar": {
       "textures": [
-        "textures/blocks/extra/foliage/oak/sapling_oak_top",
-        "textures/blocks/extra/foliage/spruce/sapling_spruce_top_pot",
-        "textures/blocks/extra/foliage/birch/sapling_birch_top",
-        "textures/blocks/extra/foliage/jungle/sapling_jungle_top",
-        "textures/blocks/extra/foliage/acacia/sapling_acacia_top",
-        "textures/blocks/extra/foliage/dark/sapling_roofed_oak_top"
+        {
+          "variations": [
+            {
+              "path": "textures/blocks/extra/foliage/poplar/orange/poplar_sapling",
+              "weight": 3
+            },
+            {
+              "path": "textures/blocks/extra/foliage/poplar/yellow/poplar_sapling",
+              "weight": 3
+            },
+            {
+              "path": "textures/blocks/extra/foliage/poplar/red/poplar_sapling",
+              "weight": 3
+            }
+          ]
+        }
       ]
     },
-    "sapling_side_pot": {
+    "sapling_poplar_top": {
       "textures": [
-        "textures/blocks/extra/foliage/oak/sapling_oak_side",
-        "textures/blocks/extra/foliage/spruce/sapling_spruce_side_pot",
-        "textures/blocks/extra/foliage/birch/sapling_birch_side",
-        "textures/blocks/extra/foliage/jungle/sapling_jungle_side",
-        "textures/blocks/extra/foliage/acacia/sapling_acacia_side",
-        "textures/blocks/extra/foliage/dark/sapling_roofed_oak_side_pot"
+        {
+          "variations": [
+            {
+              "path": "textures/blocks/extra/foliage/poplar/orange/sapling_poplar_top",
+              "weight": 3
+            },
+            {
+              "path": "textures/blocks/extra/foliage/poplar/yellow/sapling_poplar_top",
+              "weight": 3
+            },
+            {
+              "path": "textures/blocks/extra/foliage/poplar/red/sapling_poplar_top",
+              "weight": 3
+            }
+          ]
+        }
       ]
     },
-    "sapling_pot": {
+    "sapling_poplar_side": {
       "textures": [
-        "textures/blocks/extra/foliage/oak/sapling_oak_pot",
-        "textures/blocks/extra/foliage/spruce/sapling_spruce_pot",
-        "textures/blocks/extra/foliage/birch/sapling_birch_pot",
-        "textures/blocks/extra/foliage/jungle/sapling_jungle_pot",
-        "textures/blocks/extra/foliage/acacia/sapling_acacia_pot",
-        "textures/blocks/extra/foliage/dark/sapling_roofed_oak_pot"
+        {
+          "variations": [
+            {
+              "path": "textures/blocks/extra/foliage/poplar/orange/sapling_poplar_side",
+              "weight": 3
+            },
+            {
+              "path": "textures/blocks/extra/foliage/poplar/yellow/sapling_poplar_side",
+              "weight": 3
+            },
+            {
+              "path": "textures/blocks/extra/foliage/poplar/red/sapling_poplar_side",
+              "weight": 3
+            }
+          ]
+        }
       ]
+    },
+    "sapling_poplar_pot": {
+      "textures": [
+        {
+          "variations": [
+            {
+              "path": "textures/blocks/extra/foliage/poplar/orange/poplar_sapling_pot",
+              "weight": 3
+            },
+            {
+              "path": "textures/blocks/extra/foliage/poplar/yellow/poplar_sapling_pot",
+              "weight": 3
+            },
+            {
+              "path": "textures/blocks/extra/foliage/poplar/red/poplar_sapling_pot",
+              "weight": 3
+            }
+          ]
+        }
+      ]
+    },
+    "sapling_poplar_top_pot": {
+      "textures": "textures/blocks/extra/foliage/poplar/orange/sapling_poplar_top_pot"
+    },
+    "sapling_poplar_side_pot": {
+      "textures": "textures/blocks/extra/foliage/poplar/orange/sapling_poplar_side_pot"
     },
 	"dragon_egg_top": {
 		"textures": "textures/blocks/dragon_egg_top"
@@ -24359,12 +24412,7 @@
     "redstone_ore_off": {
       "textures": ["textures/blocks/extra/redstone_ore_off"]
     },
-    "sapling_cherry_pot": {
-      "textures": ["textures/blocks/extra/foliage/cherry/sapling_cherry_pot"]
-    },
-    "sapling_pale_oak_pot": {
-      "textures": ["textures/blocks/extra/foliage/pale/sapling_pale_oak_pot"]
-    },
+
     "firefly_bush_glow": {
       "textures": ["textures/blocks/extra/foliage/cherry/sapling_cherry_pot"]
     },
